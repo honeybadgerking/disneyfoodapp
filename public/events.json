@@ -26,6 +26,14 @@
           "url": "https://disneyexperiences.com/disneyland-press/release/holidays-at-the-disneyland-resort-returns-with-festival-favorites-and-classic-traditions-nov-13-2026-jan-6-2027/"
         },
         {
+          "title": "Festival of Holidays",
+          "dates": "Through Jan 6, 2027",
+          "area": "dca",
+          "badge": "Food",
+          "body": "Festive food marketplaces and the Sip and Savor Pass are at Disney California Adventure, with a mariachi holiday show on Buena Vista Street.",
+          "url": "https://www.foxla.com/news/disneyland-resort-holiday-season-dates-announcement-2026"
+        },
+        {
           "title": "Santa Visits",
           "dates": "Through Dec 24",
           "area": "both",
@@ -48,6 +56,22 @@
           "badge": "Sells out",
           "body": "Candy Palace and Trolley Treats pull handmade candy canes on these remaining days. They sell out early, so arrive at park opening for a wristband.",
           "url": "https://www.micechat.com/447033-disneyland-update-imagineering-layoffs-attendance-candy-cane-dates-christmas-decor-construction/"
+        },
+        {
+          "title": "Chip and Dale's Ornament Trail",
+          "dates": "Through Jan 6, 2027",
+          "area": "downtown",
+          "badge": "Holiday",
+          "body": "Pick up a map and stickers at a participating Downtown Disney shop ($11.99 plus tax per the fact sheet) and hunt for ornaments.",
+          "url": "https://disneyexperiences.com/disneyland-press/?p=40755"
+        },
+        {
+          "title": "Breakfast with Santa at Naples",
+          "dates": "Select dates through December",
+          "area": "downtown",
+          "badge": "Book now",
+          "body": "A Downtown Disney breakfast with Santa. Reservations are open through Patina Group.",
+          "url": "https://www.patinagroup.com/naples-ristorante-e-bar/breakfast-with-santa"
         }
       ]
     },
@@ -55,6 +79,14 @@
       "title": "Shows & Entertainment",
       "emoji": "🎭",
       "events": [
+        {
+          "title": "\"it's a small world\" Holiday",
+          "dates": "Through Jan 6, 2027",
+          "area": "dl",
+          "badge": "Holiday",
+          "body": "The ride's holiday version runs through the season. Check the app for current status.",
+          "url": "https://insidethemagic.net/?p=854367"
+        },
         {
           "title": "World of Color – Season of Light",
           "dates": "Through Jan 6, 2027",
@@ -70,6 +102,22 @@
           "badge": "Ends soon",
           "body": "Jack Skellington's Nightmare Before Christmas takeover of the Haunted Mansion wraps up with the season.",
           "url": "https://attractionsmagazine.com/disneyland-holidays-2026-dates-schedule-rides-entertainment/"
+        },
+        {
+          "title": "Christmas Fantasy Parade",
+          "dates": "Through Jan 6, 2027",
+          "area": "dl",
+          "badge": "Holiday",
+          "body": "Santa, toy soldiers, dancing reindeer and Disney characters head down Main Street, U.S.A. One guide lists showings at 3:15 and 5:30 PM; confirm times in the app.",
+          "url": "https://www.disneytouristblog.com/whats-new-returning-pausing-changing-for-christmas-2026-at-disneyland-dca/"
+        },
+        {
+          "title": "Believe… In Holiday Magic Fireworks",
+          "dates": "Through Jan 6, 2027",
+          "area": "dl",
+          "badge": "Holiday",
+          "body": "The holiday fireworks spectacular is back with seasonal music and simulated snowfall over Main Street.",
+          "url": "https://www.disneytouristblog.com/whats-new-returning-pausing-changing-for-christmas-2026-at-disneyland-dca/"
         },
         {
           "title": "Bluey's Best Day Ever!",
