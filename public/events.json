@@ -1,9 +1,9 @@
 {
-  "issue": 7,
-  "weekOf": "Dec 3 – Dec 9, 2026",
-  "updated": "2026-12-03",
-  "headline": "Fireworks, Muppets and a Goat: 2027 Is Unwrapped",
-  "tagline": "Disney just dropped its 2027 calendar while the holidays are still in full swing. Here's what to do now and what to pencil in.",
+  "issue": 8,
+  "weekOf": "Dec 10 – Dec 16, 2026",
+  "updated": "2026-12-10",
+  "headline": "Two Weeks to Christmas, and 2027 Deals Are Live",
+  "tagline": "Holiday season is in full swing, Santa's days are numbered, and Disney's new SoCal resident offers are already on sale.",
   "lead": {
     "title": "Disneyland Resort Reveals Its 2027 Calendar",
     "dates": "Announced Dec 1, 2026",
@@ -43,7 +43,7 @@
         },
         {
           "title": "Handmade Candy Canes",
-          "dates": "DL: Dec 7, 9, 14, 16, 21, 23, 25 · DCA: Dec 6, 8, 13, 15, 20, 22, 24",
+          "dates": "DL: Dec 14, 16, 21, 23, 25 · DCA: Dec 13, 15, 20, 22, 24",
           "area": "both",
           "badge": "Sells out",
           "body": "Candy Palace and Trolley Treats pull handmade candy canes on these remaining days. They sell out early, so arrive at park opening for a wristband.",
@@ -94,6 +94,14 @@
       "emoji": "🗓️",
       "events": [
         {
+          "title": "2027 SoCal Resident Ticket & Hotel Offers",
+          "dates": "On sale since Dec 1; tickets for Jan 4 – May 27, 2027, hotel stays Jan 4 – Feb 25, 2027",
+          "area": "both",
+          "badge": "Offer",
+          "body": "A 3-Day Park Hopper ticket for Southern California residents can be used on nonconsecutive dates, subject to availability. A hotel offer takes up to 20% off select Sunday-Thursday nights. Prices and blackout details weren't confirmed.",
+          "url": "https://disneyparksblog.com/dlr/disneyland-2027-calendar-events-and-offers/"
+        },
+        {
           "title": "Lunar New Year at DCA",
           "dates": "Jan 22 – Feb 21, 2027",
           "area": "dca",
@@ -124,26 +132,10 @@
           "badge": "New",
           "body": "A nighttime projection show featuring the Electric Mayhem band and other Muppet characters.",
           "url": "https://abc30.com/post/disneyland-resort-announces-2027-calendar-including-refreshed-fireworks-world-color-muppets-projections-bluey-experience/20107413/"
-        },
-        {
-          "title": "Food & Wine Festival",
-          "dates": "Mar 5 – Apr 26, 2027",
-          "area": "dca",
-          "badge": "2027",
-          "body": "Limited-time marketplace bites, live entertainment and fan favorites return to Disney California Adventure. Menus haven't been announced.",
-          "url": "https://abc30.com/post/disneyland-resort-announces-2027-calendar-including-refreshed-fireworks-world-color-muppets-projections-bluey-experience/20107413/"
-        },
-        {
-          "title": "Bluey Meet-and-Greet at DCA",
-          "dates": "Opens May 25, 2027",
-          "area": "dca",
-          "badge": "2027",
-          "body": "A new Bluey and Bingo character encounter is set to open at Disney California Adventure.",
-          "url": "https://abc30.com/post/disneyland-resort-announces-2027-calendar-including-refreshed-fireworks-world-color-muppets-projections-bluey-experience/20107413/"
         }
       ]
     }
   ],
   "tip": "Candy cane days sell out fast. Arrive at park opening, and check the app for Bluey and Fantasmic! dark days before you plan around them.",
-  "caveats": "Dates come from Disney press coverage and fan sites as of Dec 3, 2026. Always confirm in the Disneyland app."
+  "caveats": "Dates come from Disney press coverage and fan sites as of Dec 10, 2026. Always confirm in the Disneyland app."
 }
