@@ -1,16 +1,16 @@
 {
-  "issue": 7,
-  "weekOf": "Dec 3 – Dec 9, 2026",
-  "updated": "2026-12-03",
-  "headline": "Fireworks, Muppets and a Goat: 2027 Is Unwrapped",
-  "tagline": "Disney just dropped its 2027 calendar while the holidays are still in full swing. Here's what to do now and what to pencil in.",
+  "issue": 8,
+  "weekOf": "Dec 17 – Dec 23, 2026",
+  "updated": "2026-12-17",
+  "headline": "Last Call for Santa, Candy Canes and Sweethearts' Tickets",
+  "tagline": "Christmas week is here, and Disney is already selling tickets for Valentine-season magic. Here's what to catch before the holidays wrap.",
   "lead": {
-    "title": "Disneyland Resort Reveals Its 2027 Calendar",
-    "dates": "Announced Dec 1, 2026",
-    "area": "both",
-    "badge": "Just announced",
-    "body": "Remember… Dreams Come True fireworks and the original-style World of Color return Feb 19, 2027, alongside a new Muppets nighttime projection show at Carthay Circle. Lunar New Year, Food & Wine and a Bluey meet-and-greet are also on the schedule.",
-    "url": "https://abc30.com/post/disneyland-resort-announces-2027-calendar-including-refreshed-fireworks-world-color-muppets-projections-bluey-experience/20107413/"
+    "title": "Sweethearts' Nite Tickets Are On Sale",
+    "dates": "Select nights starting Jan 24, 2027; tickets on sale now",
+    "area": "dl",
+    "badge": "Ticketed",
+    "body": "The after-hours Disneyland Park party returns in early 2027 with 9 p.m.–1 a.m. hours. Ticket sales began Dec 8 for Magic Key holders and Dec 10 for the public, though outlets list slightly different night counts.",
+    "url": "https://disneyblog.com/news/disneyland-announces-sweethearts-nite-2027-dates-tickets/"
   },
   "sections": [
     {
@@ -43,7 +43,7 @@
         },
         {
           "title": "Handmade Candy Canes",
-          "dates": "DL: Dec 7, 9, 14, 16, 21, 23, 25 · DCA: Dec 6, 8, 13, 15, 20, 22, 24",
+          "dates": "DL: Dec 21, 23, 25 · DCA: Dec 20, 22, 24",
           "area": "both",
           "badge": "Sells out",
           "body": "Candy Palace and Trolley Treats pull handmade candy canes on these remaining days. They sell out early, so arrive at park opening for a wristband.",
@@ -90,9 +90,25 @@
       ]
     },
     {
-      "title": "Coming Soon: 2027",
+      "title": "Coming Soon: Early 2027",
       "emoji": "🗓️",
       "events": [
+        {
+          "title": "Disneyland After Dark: Disneylandia Nite",
+          "dates": "Apr 11, 13 and 15, 2027",
+          "area": "dl",
+          "badge": "Ticketed",
+          "body": "A new after-hours night celebrating Hispanic and Latin cultures joins the 2027 After Dark lineup. Ticket on-sale dates were still pending in sources.",
+          "url": "https://www.wdwinfo.com/news-stories/disneyland-after-dark-2027-dates-revealed-including-new-event/"
+        },
+        {
+          "title": "Sweethearts' Nite",
+          "dates": "Select nights starting Jan 24, 2027",
+          "area": "dl",
+          "badge": "Ticketed",
+          "body": "After-hours Valentine-season party at Disneyland Park, 9 p.m.–1 a.m. Sources disagree on the exact list of nights (some run to Feb 11, one to Feb 16).",
+          "url": "https://mickeyvisit.com/disneyland-sweethearts-nite-2027-returning-november-19-2026/"
+        },
         {
           "title": "Lunar New Year at DCA",
           "dates": "Jan 22 – Feb 21, 2027",
@@ -132,18 +148,10 @@
           "badge": "2027",
           "body": "Limited-time marketplace bites, live entertainment and fan favorites return to Disney California Adventure. Menus haven't been announced.",
           "url": "https://abc30.com/post/disneyland-resort-announces-2027-calendar-including-refreshed-fireworks-world-color-muppets-projections-bluey-experience/20107413/"
-        },
-        {
-          "title": "Bluey Meet-and-Greet at DCA",
-          "dates": "Opens May 25, 2027",
-          "area": "dca",
-          "badge": "2027",
-          "body": "A new Bluey and Bingo character encounter is set to open at Disney California Adventure.",
-          "url": "https://abc30.com/post/disneyland-resort-announces-2027-calendar-including-refreshed-fireworks-world-color-muppets-projections-bluey-experience/20107413/"
         }
       ]
     }
   ],
-  "tip": "Candy cane days sell out fast. Arrive at park opening, and check the app for Bluey and Fantasmic! dark days before you plan around them.",
-  "caveats": "Dates come from Disney press coverage and fan sites as of Dec 3, 2026. Always confirm in the Disneyland app."
+  "tip": "Candy cane days sell out fast, so arrive at park opening. Sweethearts' Nite nights can sell out too, so grab tickets early.",
+  "caveats": "Dates come from Disney press coverage and fan sites as of Dec 17, 2026. Always confirm in the Disneyland app."
 }
