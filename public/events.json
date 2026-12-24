@@ -1,16 +1,16 @@
 {
-  "issue": 7,
-  "weekOf": "Dec 3 – Dec 9, 2026",
-  "updated": "2026-12-03",
-  "headline": "Fireworks, Muppets and a Goat: 2027 Is Unwrapped",
-  "tagline": "Disney just dropped its 2027 calendar while the holidays are still in full swing. Here's what to do now and what to pencil in.",
+  "issue": 8,
+  "weekOf": "Dec 24 – Dec 30, 2026",
+  "updated": "2026-12-24",
+  "headline": "Last Call for Holiday Magic, Then Refurb Season Rolls In",
+  "tagline": "Christmas Eve at the Happiest Place: enjoy the festive finale, then plan around a busy January of ride refurbishments.",
   "lead": {
-    "title": "Disneyland Resort Reveals Its 2027 Calendar",
-    "dates": "Announced Dec 1, 2026",
+    "title": "Refurb Season: About a Dozen January Closures",
+    "dates": "January 2027",
     "area": "both",
-    "badge": "Just announced",
-    "body": "Remember… Dreams Come True fireworks and the original-style World of Color return Feb 19, 2027, alongside a new Muppets nighttime projection show at Carthay Circle. Lunar New Year, Food & Wine and a Bluey meet-and-greet are also on the schedule.",
-    "url": "https://abc30.com/post/disneyland-resort-announces-2027-calendar-including-refreshed-fireworks-world-color-muppets-projections-bluey-experience/20107413/"
+    "badge": "Plan ahead",
+    "body": "Fan-site calendars list roughly 12 attraction closures in January 2027, including Pinocchio's Daring Journey and Snow White's Enchanted Wish (Jan 4–8), the Haunted Mansion's switch back from its holiday overlay, and Disneyland Railroad from Jan 18 with no reopening date announced. Dates are reported from Disney's refurbishment calendar and may shift.",
+    "url": "https://lamag.com/disneyland/twelve-disneyland-attractions-closing-for-refurbishment/"
   },
   "sections": [
     {
@@ -26,14 +26,6 @@
           "url": "https://disneyexperiences.com/disneyland-press/release/holidays-at-the-disneyland-resort-returns-with-festival-favorites-and-classic-traditions-nov-13-2026-jan-6-2027/"
         },
         {
-          "title": "Santa Visits",
-          "dates": "Through Dec 24",
-          "area": "both",
-          "badge": "Ends soon",
-          "body": "Santa greets guests around the resort until Christmas Eve, including at the Redwood Creek Challenge Trail in Disney California Adventure.",
-          "url": "https://www.foxla.com/news/disneyland-resort-holiday-season-dates-announcement-2026"
-        },
-        {
           "title": "Holiday Character Dining",
           "dates": "Through Jan 3, 2027",
           "area": "both",
@@ -43,11 +35,19 @@
         },
         {
           "title": "Handmade Candy Canes",
-          "dates": "DL: Dec 7, 9, 14, 16, 21, 23, 25 · DCA: Dec 6, 8, 13, 15, 20, 22, 24",
+          "dates": "DL: Dec 25 · DCA: Dec 24",
           "area": "both",
           "badge": "Sells out",
-          "body": "Candy Palace and Trolley Treats pull handmade candy canes on these remaining days. They sell out early, so arrive at park opening for a wristband.",
+          "body": "Candy Palace and Trolley Treats pull handmade candy canes on the last remaining days from our earlier-published schedule. They sell out early, so arrive at park opening.",
           "url": "https://www.micechat.com/447033-disneyland-update-imagineering-layoffs-attendance-candy-cane-dates-christmas-decor-construction/"
+        },
+        {
+          "title": "Haunted Mansion Holiday",
+          "dates": "Through early Jan 2027; reopens classic Jan 22",
+          "area": "dl",
+          "badge": "Ends soon",
+          "body": "Jack Skellington's Nightmare Before Christmas takeover wraps with the season. Reports say the ride closes in January to remove the overlay and reopens in its classic form Jan 22.",
+          "url": "https://lamag.com/disneyland/twelve-disneyland-attractions-closing-for-refurbishment/"
         }
       ]
     },
@@ -64,86 +64,78 @@
           "url": "https://www.wdwmagic.com/wdwmagic-plus/disneyland-resort/news/26aug2026-disneyland-resort-announces-2026-holiday-season-dates-and-details.htm"
         },
         {
-          "title": "Haunted Mansion Holiday",
-          "dates": "Through Jan 6, 2027",
-          "area": "dl",
-          "badge": "Ends soon",
-          "body": "Jack Skellington's Nightmare Before Christmas takeover of the Haunted Mansion wraps up with the season.",
-          "url": "https://attractionsmagazine.com/disneyland-holidays-2026-dates-schedule-rides-entertainment/"
-        },
-        {
           "title": "Bluey's Best Day Ever!",
-          "dates": "Daily at Fantasyland Theatre; dark some December days",
+          "dates": "Select days at Fantasyland Theatre",
           "area": "dl",
           "badge": "Check dates",
-          "body": "The live Bluey and Bingo stage show continues. DisneyBlog lists December days off, but MickeyVisit lists a different set of closures, so check the app before you go.",
-          "url": "https://disneyblog.com/news/disneyland-temporarily-closes-three-attractions-in-december-2026/"
+          "body": "The live Bluey and Bingo stage show continues on select days. Check the app for showtimes.",
+          "url": "https://disneyparksblog.com/dlr/disneyland-2027-calendar-events-and-offers/"
         },
         {
           "title": "Monsters, Inc. Mike & Sulley to the Rescue!",
           "dates": "Open into 2027; closing date TBA",
           "area": "dca",
           "badge": "Reprieve",
-          "body": "The Monstropolis dark ride is staying open longer than planned while construction for the Avatar-themed land is resequenced. No closing date has been announced.",
+          "body": "The Monstropolis dark ride is staying open longer than planned. No closing date has been announced.",
           "url": "https://www.wdwinfo.com/news-stories/monsters-inc-ride-staying-open-until-2027-at-disneyland-resort/"
         }
       ]
     },
     {
-      "title": "Coming Soon: 2027",
+      "title": "Coming Soon: Early 2027",
       "emoji": "🗓️",
       "events": [
+        {
+          "title": "Pinocchio & Snow White Refurbishments",
+          "dates": "Jan 4 – Jan 8, 2027",
+          "area": "dl",
+          "badge": "Closure",
+          "body": "Two classic Fantasyland dark rides pause for refurbishment right after New Year's and are slated to reopen Jan 8.",
+          "url": "https://insidethemagic.net/2026/11/two-classic-disneyland-attractions-will-close-for-refurbishment-on-january-4th-ad1/"
+        },
         {
           "title": "Lunar New Year at DCA",
           "dates": "Jan 22 – Feb 21, 2027",
           "area": "dca",
           "badge": "2027",
-          "body": "A Year of the Goat celebration honoring Chinese, Vietnamese and Korean heritages, with new character outfits in the Mulan procession. Food and menu details haven't been released.",
-          "url": "https://abc30.com/post/disneyland-resort-announces-2027-calendar-including-refreshed-fireworks-world-color-muppets-projections-bluey-experience/20107413/"
+          "body": "A Year of the Goat celebration honoring Chinese, Vietnamese and Korean heritages, with Duffy and ShellieMay joining Mulan's Lunar New Year Procession.",
+          "url": "https://disneyparksblog.com/dlr/disneyland-2027-calendar-events-and-offers/"
         },
         {
-          "title": "Remember… Dreams Come True Returns",
-          "dates": "Starts Feb 19, 2027 (limited run)",
-          "area": "dl",
-          "badge": "2027",
-          "body": "The refreshed fireworks spectacular returns with projections on Sleeping Beauty Castle and fireworks on select nights.",
-          "url": "https://abc30.com/post/disneyland-resort-announces-2027-calendar-including-refreshed-fireworks-world-color-muppets-projections-bluey-experience/20107413/"
-        },
-        {
-          "title": "World of Color (Original) Returns",
+          "title": "Classic Nighttime Shows Return",
           "dates": "Starts Feb 19, 2027 (limited time)",
-          "area": "dca",
+          "area": "both",
           "badge": "2027",
-          "body": "An updated take on the original World of Color comes back to Paradise Bay on the same day as Remember… Dreams Come True.",
-          "url": "https://abc30.com/post/disneyland-resort-announces-2027-calendar-including-refreshed-fireworks-world-color-muppets-projections-bluey-experience/20107413/"
+          "body": "A refreshed Remember… Dreams Come True returns to Disneyland Park and an updated World of Color returns to Disney California Adventure.",
+          "url": "https://www.laughingplace.com/disney-parks/disneyland-resort-announces-2027-at-a-glance/"
         },
         {
           "title": "The Muppets Take Carthay Circle",
           "dates": "Starts Feb 19, 2027",
           "area": "dca",
           "badge": "New",
-          "body": "A nighttime projection show featuring the Electric Mayhem band and other Muppet characters.",
-          "url": "https://abc30.com/post/disneyland-resort-announces-2027-calendar-including-refreshed-fireworks-world-color-muppets-projections-bluey-experience/20107413/"
+          "body": "A nighttime projection show featuring Muppet characters, seen while walking past Carthay Circle Restaurant.",
+          "url": "https://www.laughingplace.com/disney-parks/disneyland-resort-announces-2027-at-a-glance/"
         },
         {
           "title": "Food & Wine Festival",
           "dates": "Mar 5 – Apr 26, 2027",
           "area": "dca",
           "badge": "2027",
-          "body": "Limited-time marketplace bites, live entertainment and fan favorites return to Disney California Adventure. Menus haven't been announced.",
-          "url": "https://abc30.com/post/disneyland-resort-announces-2027-calendar-including-refreshed-fireworks-world-color-muppets-projections-bluey-experience/20107413/"
+          "body": "California-inspired cuisine, specialty beverages and entertainment return to Disney California Adventure. Menus haven't been announced.",
+          "url": "https://www.laughingplace.com/disney-parks/disneyland-resort-announces-2027-at-a-glance/"
         },
         {
-          "title": "Bluey Meet-and-Greet at DCA",
-          "dates": "Opens May 25, 2027",
-          "area": "dca",
+          "title": "Hyperspace Mountain",
+          "dates": "Apr 1 – May 23, 2027",
+          "area": "dl",
           "badge": "2027",
-          "body": "A new Bluey and Bingo character encounter is set to open at Disney California Adventure.",
-          "url": "https://abc30.com/post/disneyland-resort-announces-2027-calendar-including-refreshed-fireworks-world-color-muppets-projections-bluey-experience/20107413/"
+          "body": "Space Mountain gets its Star Wars makeover again for the franchise's 50th anniversary.",
+          "url": "https://www.disneydining.com/disneyland-hyperspace-mountain-star-wars-2027-return-emd1/"
         }
       ]
     }
   ],
-  "tip": "Candy cane days sell out fast. Arrive at park opening, and check the app for Bluey and Fantasmic! dark days before you plan around them.",
-  "caveats": "Dates come from Disney press coverage and fan sites as of Dec 3, 2026. Always confirm in the Disneyland app."
+  "tip": "Heading in this week? Arrive at opening for candy canes and holiday favorites, and check the Disneyland app for New Year's Eve hours and showtimes.",
+  "caveats": "Dates come from Disney press coverage and fan sites as of Dec 24, 2026. Always confirm in the Disneyland app."
 }
